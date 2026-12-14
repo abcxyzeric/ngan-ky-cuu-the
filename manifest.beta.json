@@ -4,7 +4,7 @@
   "channel": "beta",
   "version": "34.0",
   "buildId": "34.0-vi-87ec8d88",
-  "generatedAt": "2026-12-14T05:45:50.171Z",
+  "generatedAt": "2026-12-14T05:47:32.974Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "Ngân Kỳ Cứu Thế V34.0 (Bản Việt hóa đầy đủ): Bổ sung cốt truyện tuyến dài xuyên tận thế 《Tịnh Thế Vãng Sinh Hội》, tương tác tiết lộ nguy cơ tận thế trên trang nhân vật và nhiệm vụ, diễn biến thần quyền hai bậc tại Đảo Giang Tâm cùng 36 hạng mục gia cố nền tảng toàn kho.",
@@ -155,5 +155,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "EPtcvX15KxC+4dQ/YiinhuCPYSh2GliBZ1AZJHwwndsAiWBTcsxzG6rPAbfVkGitWaZEkR3xX+emj2CHcBlB6Q=="
+  "sig": "2YUzwbM0n/M9sEISaLOlQIMm/5JIEUYxSNa4oF0TRaoOc82FFNtCNP5ZFcJqAhT++4DhK74EfPx+cCvNSyqEeQ=="
 }
