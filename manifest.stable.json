@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "stable",
   "version": "34.0",
-  "buildId": "34.0-vi-87ec8d88",
-  "generatedAt": "2026-12-14T05:47:32.974Z",
+  "buildId": "34.0-vi-9ff60a03",
+  "generatedAt": "2026-12-14T06:00:34.488Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "Ngân Kỳ Cứu Thế V34.0 (Bản Việt hóa đầy đủ): Bổ sung cốt truyện tuyến dài xuyên tận thế 《Tịnh Thế Vãng Sinh Hội》, tương tác tiết lộ nguy cơ tận thế trên trang nhân vật và nhiệm vụ, diễn biến thần quyền hai bậc tại Đảo Giang Tâm cùng 36 hạng mục gia cố nền tảng toàn kho.",
@@ -64,17 +64,17 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.c2b1d754.bundle.js",
-      "sha256": "c2b1d754b224efb75b1c67259539afe4390ab7b9749e904499998b3b0f47ef2f",
-      "bytes": 601247,
+      "file": "bundles/boot.9826ccaa.bundle.js",
+      "sha256": "9826ccaaa777b127fa65ab1d8df129ac7adaf7c7284f5b9f8b7cc59bcd881922",
+      "bytes": 602512,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.5ea3d96e.bundle.js",
-      "sha256": "5ea3d96e8bb634d03c3ab60b41d7fd369c24fa2aade1b9fea31890182b5463ce",
-      "bytes": 4860449,
+      "file": "bundles/phone-ui.dbf5db84.bundle.js",
+      "sha256": "dbf5db840bda81fd111ae14d44945d641198b068b3ebbef0aca3231c2f90ae13",
+      "bytes": 4861955,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -96,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.87ec8d88.bundle.js",
-      "sha256": "87ec8d88367581210be0ab32ea0ed820e0d1ceb39e9672e6ba785061a58a3030",
-      "bytes": 9167113,
+      "file": "bundles/panel-core.9ff60a03.bundle.js",
+      "sha256": "9ff60a03568adefa53b0f66dfae4183cabd1222cc11f04355e2eb6901586bdff",
+      "bytes": 9169918,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -137,8 +137,8 @@
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.417bddc1.json",
-      "sha256": "417bddc17dc6f057ce65333e5125b9a03745848a0f9cf0e6c3142939178cf817",
+      "file": "bundles/card-shell.fc55e9d8.json",
+      "sha256": "fc55e9d813de3803c7591e5fe6c472f6d43a673fb665e4eaab280073e73980d4",
       "bytes": 318959,
       "version": "34.0",
       "regexCount": 34
@@ -150,10 +150,10 @@
       "nsfwMirrors": [
         "https://nsfw.66008822.xyz"
       ],
-      "catalogFile": "v2/catalog/runtime_catalog.fc49847d.json",
-      "catalogSha256": "fc49847dbb4b6bd007567d0ec92acd300e668e8228b5d05c1771705056848633",
+      "catalogFile": "bundles/runtime_catalog_vi.95c7d33b.json",
+      "catalogSha256": "95c7d33b08dd941a7e755fec34b8e83e2cfffb427f7cfa04c826411fed22d293",
       "assetCount": 6982
     }
   },
-  "sig": "0iLitJIck+PCBVTkQ7XqmaMpsVnGiTfW9t3P5MF55CE362iQJOUm1Ls3dYu63yImoNBj/yBbVF7yCSMtrO+cpw=="
+  "sig": "OQNSRuXsulfzJMakSzOms2G8sni5n0h7qqH0a2Jc2jszhqDVzoXiqYAdHwTRT34Ne3P9sMz/GUYZy2Xa3DZTpg=="
 }
