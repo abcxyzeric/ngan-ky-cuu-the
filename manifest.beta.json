@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "beta",
   "version": "34.0",
-  "buildId": "34.0-vi-713e407a",
-  "generatedAt": "2026-12-14T07:06:18.172Z",
+  "buildId": "34.0-vi-8007a498",
+  "generatedAt": "2026-12-14T07:56:54.664Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "Ngân Kỳ Cứu Thế V34.0 (Bản Việt hóa đầy đủ): Bổ sung cốt truyện tuyến dài xuyên tận thế 《Tịnh Thế Vãng Sinh Hội》, tương tác tiết lộ nguy cơ tận thế trên trang nhân vật và nhiệm vụ, diễn biến thần quyền hai bậc tại Đảo Giang Tâm cùng 36 hạng mục gia cố nền tảng toàn kho.",
@@ -96,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.713e407a.bundle.js",
-      "sha256": "713e407a6fd8b59b11f3b3036d3ea968ca3dd3ac17e8239a15d71e04109aac22",
-      "bytes": 9191836,
+      "file": "bundles/panel-core.8007a498.bundle.js",
+      "sha256": "8007a498539db515d6f8b4ab710c2435b6c278ff7ba117b2d121c72937fdb42d",
+      "bytes": 9195442,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -137,8 +137,8 @@
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.2c9fda3f.json",
-      "sha256": "2c9fda3fee5faf852af0a0b54cedf0bde17905e93acbcd781d5ea2c8fd849920",
+      "file": "bundles/card-shell.25bf1b2c.json",
+      "sha256": "25bf1b2cfa580089809588588edb134fad988bf7944517a65d111bf268f57c2d",
       "bytes": 318959,
       "version": "34.0",
       "regexCount": 34
@@ -155,5 +155,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "ltiTRYZ31QveeZNeo86Dy2FApdMS7TOvnP7m2I7Uz9C97KeBZukko8RLGQUwwZyJVI8GQNkOeBOcEloXZuQeRg=="
+  "sig": "K/ZfJTinb/yphmSt14xNoyy25Oi7eSRGix1HPu7oC249+5JGtDjCcKK4xOnewngF+pAwYJ7TR62JmTbk+xmSug=="
 }
