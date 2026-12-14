@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "stable",
   "version": "34.0",
-  "buildId": "34.0-vi-22f5efd4",
-  "generatedAt": "2026-12-14T06:52:05.601Z",
+  "buildId": "34.0-vi-713e407a",
+  "generatedAt": "2026-12-14T07:06:18.172Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "Ngân Kỳ Cứu Thế V34.0 (Bản Việt hóa đầy đủ): Bổ sung cốt truyện tuyến dài xuyên tận thế 《Tịnh Thế Vãng Sinh Hội》, tương tác tiết lộ nguy cơ tận thế trên trang nhân vật và nhiệm vụ, diễn biến thần quyền hai bậc tại Đảo Giang Tâm cùng 36 hạng mục gia cố nền tảng toàn kho.",
@@ -72,9 +72,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.53fd83f9.bundle.js",
-      "sha256": "53fd83f98c33af8fe271550af966d7f564f12bba9b5cd35e7504af767972247b",
-      "bytes": 4862214,
+      "file": "bundles/phone-ui.e34f4a37.bundle.js",
+      "sha256": "e34f4a37258366b24d08cf3df080629c53a3c903c0790b0cba37c79fbde4d8e6",
+      "bytes": 4881382,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -96,9 +96,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.22f5efd4.bundle.js",
-      "sha256": "22f5efd4c4fa052b5e8928ecd121229d996b8c83d7ea600b72be54ece3fff4d4",
-      "bytes": 9172724,
+      "file": "bundles/panel-core.713e407a.bundle.js",
+      "sha256": "713e407a6fd8b59b11f3b3036d3ea968ca3dd3ac17e8239a15d71e04109aac22",
+      "bytes": 9191836,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -137,8 +137,8 @@
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.5a678e47.json",
-      "sha256": "5a678e474e6ffc306a9a061beae679f4ce87f0ab2f225c02a5335b32d75e9a56",
+      "file": "bundles/card-shell.2c9fda3f.json",
+      "sha256": "2c9fda3fee5faf852af0a0b54cedf0bde17905e93acbcd781d5ea2c8fd849920",
       "bytes": 318959,
       "version": "34.0",
       "regexCount": 34
@@ -155,5 +155,5 @@
       "assetCount": 6982
     }
   },
-  "sig": "qpLJqz0gjn2A8V59j+ooEiStrl4NvpwKhDsaA7NnuZ962XINwhJaW3rptBTaWQqP5yi+EkwtAh1FQaCyiUjFsg=="
+  "sig": "GokYDHPw0cuzSbzTEwCAZHp4e8j3Tz5FCz42cdiddNDNsspqO/X9mzaBOz2YQU6b3/TccGKrdY9C3ChP7P8VRQ=="
 }
