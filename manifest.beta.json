@@ -1,0 +1,160 @@
+{
+  "schema": "yinqi-cloud-manifest/v1",
+  "schemaEpoch": "v31",
+  "channel": "beta",
+  "version": "34.0",
+  "buildId": "34.0-vi-b1c60412",
+  "generatedAt": "2026-12-14T05:13:07.425Z",
+  "compatApi": 1,
+  "updateMode": "manual",
+  "changelogSummary": "Ngân Kỳ Cứu Thế V34.0 (Bản Việt hóa đầy đủ): Bổ sung cốt truyện tuyến dài xuyên tận thế 《Tịnh Thế Vãng Sinh Hội》, tương tác tiết lộ nguy cơ tận thế trên trang nhân vật và nhiệm vụ, diễn biến thần quyền hai bậc tại Đảo Giang Tâm cùng 36 hạng mục gia cố nền tảng toàn kho.",
+  "changelogItems": [
+    "Cốt truyện tuyến dài xuyên tận thế 《Tịnh Thế Vãng Sinh Hội》, giải mã lời tiên tri đại kiếp Từ Hàng Quán và bí ẩn Cứu Thế Chủ",
+    "Bổ sung tương tác tiết lộ nguy cơ tận thế tại trang nhân vật & nhiệm vụ, hỗ trợ ẩn mình điều tra, dùng trang bị bảo hộ hoặc vũ lực phá cục",
+    "Cứ điểm Đảo Giang Tâm sau tận thế bổ sung diễn biến thần quyền hai bậc, liên kết sâu với điện thoại nhỏ và ký ức tự sự YSM",
+    "Gia cố toàn diện hơn 30 hạng mục: chống lỗi 413 khi xóa tầng, miễn tử mũi tiêm đảo ngược hóa tang thi, tách DNA sinh ảnh 4 chiều và đồng bộ chuẩn Việt hóa 100%"
+  ],
+  "requiresPreinstalledMvu": false,
+  "offlineRecovery": {
+    "includesMvuBundle": true,
+    "requiresPreinstalledMvu": false
+  },
+  "killSwitch": false,
+  "forceChannel": null,
+  "cdn": {
+    "primary": "https://cdn.jsdelivr.net/gh/abcxyzeric/ngan-ky-cuu-the@main",
+    "jsdelivrMirrors": [
+      "https://cdn.jsdelivr.net",
+      "https://gcore.jsdelivr.net",
+      "https://testingcf.jsdelivr.net",
+      "https://fastly.jsdelivr.net"
+    ]
+  },
+  "bundles": {
+    "mvu-zod": {
+      "file": "bundles/mvu-zod.cc33033a.bundle.js",
+      "mirrors": [
+        "https://gcore.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js",
+        "https://testingcf.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js",
+        "https://fastly.jsdelivr.net/gh/MagicalAstrogy/MagVarUpdate/artifact/bundle.js"
+      ],
+      "sha256": "cc33033a2f9886d0eb5e2231f862faeee8be29bd44890e38b815983269ddfdaa",
+      "bytes": 611623,
+      "compatApi": 1,
+      "critical": true,
+      "isModule": true,
+      "lazy": false,
+      "requiresPreinstalledMvu": false
+    },
+    "schema-design": {
+      "file": "bundles/schema-design.8620eb71.bundle.js",
+      "sha256": "8620eb71ddf8e46b479c2f778afe0290c96c72abda6edaab3c2eb52222d8e2b2",
+      "bytes": 58493,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false,
+      "baseSeedFallback": true
+    },
+    "value-guard": {
+      "file": "bundles/value-guard.a9c710fb.bundle.js",
+      "sha256": "a9c710fbfb5ded6838359bfa4e18ed3a4f7b0f6399d9e1e2242eef2f4fc2a999",
+      "bytes": 148980,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false,
+      "baseSeedFallback": true
+    },
+    "boot": {
+      "file": "bundles/boot.c2b1d754.bundle.js",
+      "sha256": "c2b1d754b224efb75b1c67259539afe4390ab7b9749e904499998b3b0f47ef2f",
+      "bytes": 601247,
+      "compatApi": 1,
+      "critical": true,
+      "lazy": false
+    },
+    "phone-ui": {
+      "file": "bundles/phone-ui.23d95f40.bundle.js",
+      "sha256": "23d95f408f2479550bae65b64dc362509441de775030698a979f527e5930f87e",
+      "bytes": 4859817,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false
+    },
+    "igs-upstream": {
+      "file": "bundles/igs-upstream.83cf6038.bundle.js",
+      "sha256": "83cf603897b8a7ead5937f5c31bdd13295cce197db8031859a85bb18e4abe917",
+      "bytes": 4964218,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": true
+    },
+    "simulation-upstream": {
+      "file": "bundles/simulation-upstream.c27b0282.bundle.js",
+      "sha256": "c27b02821579a50f47ca609a821371e1b19964fc9cfde91631b9ad2721f4919a",
+      "bytes": 2856865,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": true
+    },
+    "panel-core": {
+      "file": "bundles/panel-core.b1c60412.bundle.js",
+      "sha256": "b1c6041203cb36169be9b95602bcc55e9f931d7bfc28047c0fde174cfe4b408c",
+      "bytes": 9167128,
+      "compatApi": 1,
+      "critical": true,
+      "lazy": false
+    },
+    "dialogue-v71": {
+      "file": "bundles/dialogue-v71.2bd3175e.bundle.js",
+      "sha256": "2bd3175e043a938cdf84bf9f5bd7f762c9afc350a280f98ed9335f3d03840ad6",
+      "bytes": 235310,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false
+    },
+    "bubble-lite": {
+      "file": "bundles/bubble-lite.311042f5.bundle.js",
+      "sha256": "311042f5662194b07524f8840dd4132ed66ab90c12059b0544aded98a2b886cb",
+      "bytes": 171732,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false
+    },
+    "pojia-relocate": {
+      "file": "bundles/pojia-relocate.590e6adc.bundle.js",
+      "sha256": "590e6adc0fadb19c50ed9fe39b4dd2f14106bc9ad5951bf3ae36570b23491c17",
+      "bytes": 2032,
+      "compatApi": 1,
+      "critical": false,
+      "lazy": false,
+      "baseSeedFallback": true
+    }
+  },
+  "assets": {
+    "worldbook": {
+      "file": "bundles/worldbook.608d6048.json",
+      "sha256": "608d604801f1b76a7aafbaca8c4a4f646c686403a4a1638af163036c8d4f9902",
+      "bytes": 3933135,
+      "entryCount": 185
+    },
+    "cardShell": {
+      "file": "bundles/card-shell.fd50d1ef.json",
+      "sha256": "fd50d1efd3a748bf7255f45f065eadbc081cbc7931bfae66e5a2f7c4444694a1",
+      "bytes": 319088,
+      "version": "34.0",
+      "regexCount": 34
+    },
+    "cloudMedia": {
+      "sfwMirrors": [
+        "https://sfw.66008822.xyz"
+      ],
+      "nsfwMirrors": [
+        "https://nsfw.66008822.xyz"
+      ],
+      "catalogFile": "v2/catalog/runtime_catalog.fc49847d.json",
+      "catalogSha256": "fc49847dbb4b6bd007567d0ec92acd300e668e8228b5d05c1771705056848633",
+      "assetCount": 6982
+    }
+  },
+  "sig": "Okt8WrhZV0JWHmfZNhLskhHQSGwfBPeQ/93BvXwHnwIm30LBy7OpwEZhjbDG2jKRcQWD7No4CqzmZ5BgHy7gpg=="
+}
