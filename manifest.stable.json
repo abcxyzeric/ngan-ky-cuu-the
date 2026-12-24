@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "stable",
   "version": "34.3",
-  "buildId": "34.3-vi-34054719",
-  "generatedAt": "2026-12-24T05:39:45.136Z",
+  "buildId": "34.3-vi-692570c7",
+  "generatedAt": "2026-12-24T06:08:47.265Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "Ngân Kỳ Cứu Thế V34.3 (Bản Việt hóa đầy đủ): Nâng cấp giao diện Lưu Ly Hắc Diệu Thạch cho toàn bộ bảng hệ thống, điện thoại nhỏ & 9 ứng dụng; ảnh đại diện HD mới của Lâm Tri Ý; công tắc ảnh chính thức 3 chọn 1; tinh chỉnh thanh trạng thái nổi và kho ảnh R2 7.290 mục.",
@@ -73,9 +73,9 @@
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.642fbd95.bundle.js",
-      "sha256": "642fbd9527c003507620a559ca49783115bde61b873dbfafcf9a1e43791c66bc",
-      "bytes": 5162983,
+      "file": "bundles/phone-ui.52dc9c08.bundle.js",
+      "sha256": "52dc9c08fbc6e1f2b1bd89f609338033a5c440dc8ec00fc41684548a97e3ca23",
+      "bytes": 5163209,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -97,17 +97,17 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.34054719.bundle.js",
-      "sha256": "34054719c133625479aaa5071ab734c0a7ed1c153ecee4c16b74c9a6a6dddf60",
-      "bytes": 9437811,
+      "file": "bundles/panel-core.692570c7.bundle.js",
+      "sha256": "692570c70a566ab78e2af49332e729acf96c2ebfb49d19053f42d3cf4bd17214",
+      "bytes": 9438170,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.ee7a5c79.bundle.js",
-      "sha256": "ee7a5c799d5b55832ac88e66264a421ac446cc2e208d8784d31a7a9623a205f7",
-      "bytes": 240479,
+      "file": "bundles/dialogue-v71.aeb70fc7.bundle.js",
+      "sha256": "aeb70fc7fa11e68b90e6f2de05acb327a76dbdeed3f22d9da9853299c3ad3e16",
+      "bytes": 240566,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -138,9 +138,9 @@
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.b23ccb15.json",
-      "sha256": "b23ccb15dbf90aea0371c6f59dc9b5f520869b8a9455a73202ad8c68482db636",
-      "bytes": 331651,
+      "file": "bundles/card-shell.c0c85a42.json",
+      "sha256": "c0c85a426333be7dc13147e1cd1c67b690f6a98cd77b526f0f7ffc0c2852ff9c",
+      "bytes": 332140,
       "version": "34.3",
       "regexCount": 34
     },
@@ -156,5 +156,5 @@
       "assetCount": 7290
     }
   },
-  "sig": "T3W77eMrHkKNsNL8Q/1kqSGGRWeh31oz3BDA5IWkyJFJz0iuVmE/ksSb/PMReclbaV/aGMuB3oYhEEorh8bMwA=="
+  "sig": "F0MHtr/BE5r2zPGKeezo8eY0QOHzTUlUrrErhjPq4/PSPn/083P2Dd7/w+7OsKgvcy4IU9KCkd0WDNWvwAMg7w=="
 }
