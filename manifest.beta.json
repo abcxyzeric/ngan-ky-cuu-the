@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "beta",
   "version": "34.3",
-  "buildId": "34.3-vi-dfaea31d",
-  "generatedAt": "2026-12-24T06:17:54.533Z",
+  "buildId": "34.3-vi-b8d5b138",
+  "generatedAt": "2026-12-24T06:47:58.721Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "Ngân Kỳ Cứu Thế V34.3 (Bản Việt hóa đầy đủ): Nâng cấp giao diện Lưu Ly Hắc Diệu Thạch cho toàn bộ bảng hệ thống, điện thoại nhỏ & 9 ứng dụng; ảnh đại diện HD mới của Lâm Tri Ý; công tắc ảnh chính thức 3 chọn 1; tinh chỉnh thanh trạng thái nổi và kho ảnh R2 7.290 mục.",
@@ -65,17 +65,17 @@
       "baseSeedFallback": true
     },
     "boot": {
-      "file": "bundles/boot.f4512eda.bundle.js",
-      "sha256": "f4512edabb756876cbc1d2bc8ab4a1f986739bc9d370ef946b910a63fd532037",
-      "bytes": 615419,
+      "file": "bundles/boot.22666fdd.bundle.js",
+      "sha256": "22666fdddae32e580e685aaece273c564b99003712239b4df156fb75b0865cfb",
+      "bytes": 615393,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "phone-ui": {
-      "file": "bundles/phone-ui.52dc9c08.bundle.js",
-      "sha256": "52dc9c08fbc6e1f2b1bd89f609338033a5c440dc8ec00fc41684548a97e3ca23",
-      "bytes": 5163209,
+      "file": "bundles/phone-ui.a4f51b41.bundle.js",
+      "sha256": "a4f51b41a0df8da0cc9b87d325b665ae79f89dc4dc21283c0737f8d7e680d3e8",
+      "bytes": 5164287,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -97,17 +97,17 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.dfaea31d.bundle.js",
-      "sha256": "dfaea31db9876f4d51514e9f5b367232942acd2d6f87ba2cae742546d05df4fb",
-      "bytes": 9438187,
+      "file": "bundles/panel-core.b8d5b138.bundle.js",
+      "sha256": "b8d5b1382595ef9f37250fb93a2d5274184c8f221d5c3e90b64b4075b517f7c5",
+      "bytes": 9445102,
       "compatApi": 1,
       "critical": true,
       "lazy": false
     },
     "dialogue-v71": {
-      "file": "bundles/dialogue-v71.aeb70fc7.bundle.js",
-      "sha256": "aeb70fc7fa11e68b90e6f2de05acb327a76dbdeed3f22d9da9853299c3ad3e16",
-      "bytes": 240566,
+      "file": "bundles/dialogue-v71.5230fdba.bundle.js",
+      "sha256": "5230fdba2a0071bda111d6970da9067a5fd2a80c761406a9c7c34e15b3517944",
+      "bytes": 240563,
       "compatApi": 1,
       "critical": false,
       "lazy": false
@@ -132,14 +132,14 @@
   },
   "assets": {
     "worldbook": {
-      "file": "bundles/worldbook.9647f743.json",
-      "sha256": "9647f74391e74663ab2c03c4662d44737183d24ac6c038f8e9886fb57a51596b",
-      "bytes": 3951061,
+      "file": "bundles/worldbook.986ad9e0.json",
+      "sha256": "986ad9e07cdaf37992a4056fecb23af7e4149a4a423dfe7e962d6f43bb9fa2c0",
+      "bytes": 3951045,
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.3c833389.json",
-      "sha256": "3c8333896b6e50957e420846771e95af767daccbc99697d85986ec68e8e32106",
+      "file": "bundles/card-shell.1c2adce9.json",
+      "sha256": "1c2adce91cc0e5081136d56895cb1ba3a75e6b53d34db5631a76c8ccb771764d",
       "bytes": 332140,
       "version": "34.3",
       "regexCount": 34
@@ -156,5 +156,5 @@
       "assetCount": 7290
     }
   },
-  "sig": "e8/ktHQD5kxpC4i6O2OsrISTZ5nlRKhIOHZo0guMFlNJumfmhS1br/HIQrU/xK4GiPMWmZSGjPriTj4uyWyaiA=="
+  "sig": "O6SZ04hVe3xPdewEMN+kvEDuy68MEGy/pNMIJBUwJAZkz2+zxYKszxaxg1uT04Od2WjIzkGolA6NUpc0C48YMA=="
 }
