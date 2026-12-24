@@ -3,8 +3,8 @@
   "schemaEpoch": "v31",
   "channel": "stable",
   "version": "34.3",
-  "buildId": "34.3-vi-692570c7",
-  "generatedAt": "2026-12-24T06:08:47.265Z",
+  "buildId": "34.3-vi-dfaea31d",
+  "generatedAt": "2026-12-24T06:17:54.533Z",
   "compatApi": 1,
   "updateMode": "manual",
   "changelogSummary": "Ngân Kỳ Cứu Thế V34.3 (Bản Việt hóa đầy đủ): Nâng cấp giao diện Lưu Ly Hắc Diệu Thạch cho toàn bộ bảng hệ thống, điện thoại nhỏ & 9 ứng dụng; ảnh đại diện HD mới của Lâm Tri Ý; công tắc ảnh chính thức 3 chọn 1; tinh chỉnh thanh trạng thái nổi và kho ảnh R2 7.290 mục.",
@@ -97,9 +97,9 @@
       "lazy": true
     },
     "panel-core": {
-      "file": "bundles/panel-core.692570c7.bundle.js",
-      "sha256": "692570c70a566ab78e2af49332e729acf96c2ebfb49d19053f42d3cf4bd17214",
-      "bytes": 9438170,
+      "file": "bundles/panel-core.dfaea31d.bundle.js",
+      "sha256": "dfaea31db9876f4d51514e9f5b367232942acd2d6f87ba2cae742546d05df4fb",
+      "bytes": 9438187,
       "compatApi": 1,
       "critical": true,
       "lazy": false
@@ -138,8 +138,8 @@
       "entryCount": 185
     },
     "cardShell": {
-      "file": "bundles/card-shell.c0c85a42.json",
-      "sha256": "c0c85a426333be7dc13147e1cd1c67b690f6a98cd77b526f0f7ffc0c2852ff9c",
+      "file": "bundles/card-shell.3c833389.json",
+      "sha256": "3c8333896b6e50957e420846771e95af767daccbc99697d85986ec68e8e32106",
       "bytes": 332140,
       "version": "34.3",
       "regexCount": 34
@@ -156,5 +156,5 @@
       "assetCount": 7290
     }
   },
-  "sig": "F0MHtr/BE5r2zPGKeezo8eY0QOHzTUlUrrErhjPq4/PSPn/083P2Dd7/w+7OsKgvcy4IU9KCkd0WDNWvwAMg7w=="
+  "sig": "r/eD0nNn8Q0HsmLBh2Z5Kw9CnW5IZr7XG4sJasjknjN2/FmTr83CS5/twYo9jQT0w5xGKxyEeOKsQ1dB5aQ2HQ=="
 }
